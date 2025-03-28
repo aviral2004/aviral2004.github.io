@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2025-03-06 17:09:00-0000
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+First paper on *emergent stacks in transformers* accepted at the ICLR World Models Workshop 2025! :tada:
