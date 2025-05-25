@@ -56,6 +56,9 @@ ninja.data = [{
           section: "News",},{id: "news-paper-on-emergent-stacks-in-transformers-also-accepted-at-naacl-student-research-workshop-2025-rocket",
           title: 'Paper on emergent stacks in transformers also accepted at NAACL Student Research Workshop...',
           description: "",
+          section: "News",},{id: "news-paper-on-harnessing-diffusion-generated-synthetic-images-for-fair-image-classification-accepted-at-the-synthetic-data-for-computer-vision-workshop-at-cvpr-2025-smile",
+          title: 'Paper on harnessing diffusion-generated synthetic images for fair image classification accepted at the...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
