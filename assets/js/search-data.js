@@ -59,6 +59,12 @@ ninja.data = [{
           section: "News",},{id: "news-paper-on-harnessing-diffusion-generated-synthetic-images-for-fair-image-classification-accepted-at-the-synthetic-data-for-computer-vision-workshop-at-cvpr-2025-smile",
           title: 'Paper on harnessing diffusion-generated synthetic images for fair image classification accepted at the...',
           description: "",
+          section: "News",},{id: "news-started-my-summer-internship-at-trexquant-star",
+          title: 'Started my summer internship at Trexquant! :star:',
+          description: "",
+          section: "News",},{id: "news-paper-on-steering-vectors-for-bias-correction-at-inference-time-accepted-at-the-actionable-interpretability-workshop-at-icml-2025-wheel",
+          title: 'Paper on steering vectors for bias correction at inference time accepted at the...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
