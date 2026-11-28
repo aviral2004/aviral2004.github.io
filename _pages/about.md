@@ -2,18 +2,18 @@
 layout: about
 title: about
 permalink: /
-subtitle: "Undergraduate Researcher @BITS Pilani | Research Intern @IISc Bangalore | Incoming Quant Research Intern @Trexquant"
+subtitle: "Software Engineer @Stripe | Research Fellow @SPAR | Interpretability & AI Safety"
 
 profile:
   align: right
   image: profile_pic.jpeg
-  image_circular: false # crops the image to make it circular
+  image_circular: false # crops the image to make it circula
   more_info:
-    <center>BITS Pilani</center>
+    <center>Bangalore, India</center>
     <center>
         <a href="https://www.linkedin.com/in/aviral-gupta-690309169/">LinkedIn</a> | 
         <a href="https://github.com/aviral2004">GitHub</a> |
-        <a href="mailto:f20220097@pilani.bits-pilani.ac.in">Email</a>
+        <a href="mailto:aviralg1975@gmail.com">Email</a>
     </center>
 
 
@@ -23,7 +23,7 @@ social: false # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: 5 # leave blank to include all the news in the `_news` folde
 
 latest_posts:
   enabled: false
@@ -33,12 +33,12 @@ latest_posts:
 
 Hey, thanks for stopping by! :wave:
 
-I'm a junior undergraduate in the Computer Science Department at [BITS Pilani](https://www.bits-pilani.ac.in), deeply passionate about deep learning :). My research spans various areas in AI and DL, including diffusion models, fairness, and interpretability.
+I'm a Software Engineer at [Stripe](https://stripe.com) on the Verifications and Identity Platform team, and a Research Fellow at the [Supervised Program for Alignment Research (SPAR)](https://sparai.org). I graduated with a B.E. in Computer Science from [BITS Pilani](https://www.bits-pilani.ac.in) in 2026.
 
-I am currently a research intern at the [Vision and AI Lab](https://val.cds.iisc.ac.in/index.html), IISc Bangalore, where I work on ML fairness, bias mitigation, and domain generalization using synthetic data-driven approaches. My current focus is on unsupervised debiasing techniques through counterfactual dataset generation with diffusion models. Independently, my recent work and publications explore how interpretability methods can be enhanced using formal languages and structured representations.
+My research interests are applied and mechanistic interpretability, AI safety, and behavioural evaluation of LLMs. At SPAR, I'm studying whether activation probes can still catch unsafe intent once a model's chain-of-thought becomes illegible and CoT monitoring fails.
 
-More recently, I have been interested in multi-modal intepretability and mechanistic interpretability in vision. I am exploring principled methods to peer inside vision models leveraging MI techniques to understand and mitigate bias through interpretability-driven solutions.
+Before this, I was a research intern at the [Vision and AI Lab](https://val.cds.iisc.ac.in/index.html), IISc Bangalore, with [Prof. R. Venkatesh Babu](https://cds.iisc.ac.in/faculty/venky/), working on fair image classification with diffusion-generated data. My independent work uses interpretability tools such as steering vectors and probes to correct biased classifiers, to open up the tabular foundation model TabPFN, and to understand how transformers learn formal languages.
 
-This summer, I will also be interning at [Trexquant](https://trexquant.com) as a ML Quant Researcher, where I will work on developing alphas for trading equities and futures markets using ML methods.
+At Stripe, I build backend services and multimodal agents that verify businesses and identity documents at scale. I've also spent a summer as an ML Quant Research Intern at [Trexquant](https://trexquant.com).
 
-:rocket: Always looking to collaborate on interesting problems, drop a mail!
+:rocket: Always happy to chat about interpretability and safety, drop a mail!
